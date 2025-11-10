@@ -1,0 +1,25 @@
+# Autonomous Vehicle System - Python Dependencies
+# Install with: pip install -r requirements.txt
+
+# Core Computer Vision
+opencv-python>=4.5.0
+numpy>=1.19.0
+
+# Camera Interface (Oak-D Lite)
+depthai>=2.15.0
+
+# Motor Control (VESC)
+# Install separately: pip install git+https://github.com/LiamBindle/PyVESC.git@master
+
+# Serial Communication
+pyserial>=3.5
+
+# Development and Testing
+pytest>=6.0.0
+pytest-cov>=2.12.0
+black>=21.0.0
+flake8>=3.8.0
+
+# Optional: For enhanced features
+# matplotlib>=3.3.0  # For plotting and analysis
+# pillow>=8.0.0      # For additional image processing
